@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 20;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #ffffff;
+    padding: 80px 40px;
+}
+
+.timeline-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.timeline-dots {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 150px;
+    margin-bottom: 12px;
+    height: 20px;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    
+}
+
+.dot.blue {
+    background: #0099da;
+}
+
+.dot.green {
+    background: #2ecc71;
+}
+
+.timeline-line {
+    height: 4px;
+    background: linear-gradient(to right, #0099da, #2ecc71);
+    position: relative;
+
+}
+
+.timeline-cards {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: -2px;  
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    width: 23%;
+    background: #ffffff;
+    text-align: center;
+    padding: 30px 22px;
+    border-radius: 14px;
+  
+}
+
+.card h3 {
+    color: #0099da;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.card p {
+    color: #4a5568;
+    font-size: 14.5px;
+    line-height: 1.6;
+}
